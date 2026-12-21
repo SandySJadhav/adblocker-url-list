@@ -47,3 +47,12 @@
 ||adsextramileage.com^
 ||adsgoogle.com^
 ||app-measurement-cn.com^
+||goog-ad-development.com^
+||google-anallytics.info^
+||google-analytics.bi.owox.com^
+||google-analytycs.com^
+||google.qualtrics.com^
+||googleads-cn.com^
+||googleads.com^
+||googleadsserving.cn^
+||googleadwords.com^
