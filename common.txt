@@ -1572,15 +1572,7 @@
 ||goo.gl^
 ||youtu.be^
 ||yt.be^
-||withyoutube.com^
 ||youtube-nocookie.com^
-||youtube.be^
-||youtube.de^
-||youtube.es^
-||youtube.fr^
-||youtube.nl^
-||youtube.pl^
-||youtubeeducation.com^
 ||ytimg.com^
 ||fitbit.com^
 ||accounts.nest.com^
