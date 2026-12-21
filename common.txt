@@ -4,7 +4,7 @@
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
 ||googleads.g.doubleclick.net
-||i.ytimg.com
+||ggpht.com
 ||adgoogle.net^
 ||googlevideo.com^
 ||google-analytics.com^
