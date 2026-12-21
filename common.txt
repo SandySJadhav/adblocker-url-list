@@ -3,6 +3,7 @@
 ! Description: Completely blocks all Google-related domains (including YouTube).
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
+||app-analytics-services.com^
 ||adgoogle.net^
 ||crashlytics.com^
 ||google-analytics-cn.com^
