@@ -6,3 +6,8 @@
 ||app-analytics-services.com^
 ||adgoogle.net^
 ||googlevideo.com^
+||google-analytics.com^
+||crashlytics.com^
+||google-analytics-cn.com^
+||googlevads-cn.com^
+||app-measurement.com^
