@@ -3,7 +3,7 @@
 ! Description: Completely blocks all Google-related domains (including YouTube).
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-||app-analytics-services.com^
+||googleads.g.doubleclick.net
 ||adgoogle.net^
 ||googlevideo.com^
 ||google-analytics.com^
@@ -25,6 +25,7 @@
 ||doubleclickusercontent.com^
 ||googledoubleclick.net^
 ||adometry.com^
+||app-analytics-services.com^
 ||ads.cc^
 ||ads.cc-dt.com^
 ||adsbygoogle.com^
