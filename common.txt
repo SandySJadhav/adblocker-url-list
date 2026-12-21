@@ -5,3 +5,4 @@
 !
 ||app-analytics-services.com^
 ||adgoogle.net^
+||googlevideo.com^
