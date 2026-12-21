@@ -6,7 +6,6 @@
 ||googleads.g.doubleclick.net
 ||ggpht.com
 ||adgoogle.net^
-||googlevideo.com^
 ||google-analytics.com^
 ||crashlytics.com^
 ||google-analytics-cn.com^
@@ -58,3 +57,8 @@
 ||googleads.com^
 ||googleadsserving.cn^
 ||googleadwords.com^
+
+! Hotstar
+||pubads.g.doubleclick.net^
+||googleads.g.doubleclick.net^
+||ads.hotstar.com^
